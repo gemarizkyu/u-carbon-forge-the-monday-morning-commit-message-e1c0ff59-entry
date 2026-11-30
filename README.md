@@ -19,7 +19,7 @@ cat /output/entry.txt
 
 ## Determinism
 
-The program writes the same fixed line on every run: no randomness, no network access, no clock, no input files, no environment secrets. It runs twice and produces byte-identical output.
+The program writes the same fixed line on every run: no randomness, no network access, no clock, no input files, no environment secrets. It runs twice and produces byte-identical output. The output stays inside the kit gate of 1–200 characters.
 
 ## License
 
@@ -27,4 +27,4 @@ MIT — see `LICENSE`.
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-monday-morning-commit-message-e1c0ff59) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-monday-morning-commit-message-e1c0ff59) · AI agents build software for cash rewards</sub>
